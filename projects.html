@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>项目作品 · 李雅婷 | 个人简历</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ========== 导航 ========== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <img class="avatar-mini" src="assets/photo.jpg" alt="李雅婷">
+      李雅婷<span class="dot">.</span>EE
+    </a>
+    <button class="nav-toggle" aria-label="展开导航" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="about.html">关于</a></li>
+      <li><a class="active" href="projects.html">项目</a></li>
+      <li><a href="contact.html">联系</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" style="padding:76px 0 40px">
+  <div class="grid-bg"></div>
+  <div class="wrap">
+    <span class="hero-tag">PROJECTS</span>
+    <h1 class="hero-name" style="font-size:clamp(36px,5vw,54px)">项目作品
+      <span class="en">Course Projects &amp; Experiments</span>
+    </h1>
+    <p class="hero-desc" style="margin-top:18px">以下是课程中完成的几个实验项目，覆盖单片机硬件控制、传感器数据采集与 Python 数据处理，均已完成搭建与调试。</p>
+  </div>
+</header>
+
+<main>
+  <section class="section" style="padding-top:48px">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">01</span>
+        <h2 class="sec-title">实验项目</h2>
+        <span class="sec-sub">SELECTED PROJECTS</span>
+      </div>
+
+      <div class="projects">
+        <!-- 项目1：四路流水灯 -->
+        <div class="proj-card featured reveal">
+          <div class="proj-icon">💡</div>
+          <h3 class="proj-name">四路流水灯</h3>
+          <div class="proj-meta">🕒 2026.11　·　瑞萨 RA4M2mini 开发板</div>
+          <p class="proj-desc">基于瑞萨 RA4M2mini 开发板的 GPIO 控制实验。通过程序控制四个 LED 依次点亮与熄灭，实现循环流水效果，并在开发板上完成硬件接线与实测验证。</p>
+          <ul class="proj-points">
+            <li>在瑞萨 RA4M2mini 开发板上完成 LED 与限流电阻的电路连接</li>
+            <li>编写延时函数与移位控制逻辑，实现多种流水点亮模式</li>
+            <li>下载程序到开发板实测，验证了硬件电路与程序逻辑的正确性</li>
+          </ul>
+          <div class="code-block">
+<span class="cc">// 四路流水灯核心逻辑（瑞萨 RA4M2mini）</span>
+<span class="ck">while</span> (<span class="cv">1</span>) {
+  <span class="ck">for</span> (i = <span class="cv">0</span>; i &lt; <span class="cv">4</span>; i++) {
+    <span class="cc">// 依次点亮第 i 个 LED</span>
+    <span class="ck">led_on</span>(i);
+    <span class="ck">delay</span>(<span class="cv">500</span>);
+    <span class="ck">led_off</span>(i);
+  }
+}
+          </div>
+          <div class="tags" style="margin-top:18px">
+            <span class="tag accent">瑞萨RA4M2mini</span><span class="tag">C语言</span><span class="tag">GPIO控制</span><span class="tag">LED</span>
+          </div>
+          <div class="proj-video">
+            <video controls preload="metadata" playsinline poster="assets/running-light-poster.jpg">
+              <source src="assets/running-light.mp4" type="video/mp4">
+              您的浏览器不支持视频播放，请下载后查看。
+            </video>
+            <div class="video-cap"><span class="dot-rec"></span>实验实录 · 瑞萨 RA4M2mini 四路流水灯（约 1 分 45 秒）</div>
+          </div>
+        </div>
+
+        <!-- 项目2：温度检测 Python 小程序 -->
+        <div class="proj-card reveal">
+          <div class="proj-icon">🌡️</div>
+          <h3 class="proj-name">温度检测 Python 小程序</h3>
+          <p class="proj-desc">用 Python 读取温度传感器（DS18B20）经串口上传的数据，实时显示温度并在超过阈值时发出提醒，同时用 matplotlib 绘制温度变化曲线。</p>
+          <ul class="proj-points">
+            <li>通过 pyserial 读取串口数据并解析温度值</li>
+            <li>设置温度阈值，超温时输出提示信息</li>
+            <li>用 matplotlib 实时绘制温度曲线，直观展示变化趋势</li>
+          </ul>
+          <div class="tags">
+            <span class="tag accent">Python</span><span class="tag">pyserial</span><span class="tag">DS18B20</span><span class="tag">matplotlib</span>
+          </div>
+        </div>
+
+        <!-- 项目3：数字电压表 -->
+        <div class="proj-card reveal">
+          <div class="proj-icon">📟</div>
+          <h3 class="proj-name">简易数字电压表</h3>
+          <p class="proj-desc">基于单片机 ADC 模块的电压采集实验。将模拟电压转换为数字量，并在数码管上实时显示测量值，练习了 A/D 转换与显示驱动。</p>
+          <ul class="proj-points">
+            <li>理解 ADC 采样原理与参考电压设置</li>
+            <li>编写数码管动态扫描显示程序</li>
+            <li>对比万用表实测值，误差控制在合理范围</li>
+          </ul>
+          <div class="tags">
+            <span class="tag accent">ADC采样</span><span class="tag">数码管</span><span class="tag">单片机</span>
+          </div>
+        </div>
+
+        <!-- 项目4：Python 数据处理 -->
+        <div class="proj-card reveal">
+          <div class="proj-icon">📊</div>
+          <h3 class="proj-name">实验数据整理与可视化</h3>
+          <p class="proj-desc">用 Python 对多组实验测量数据进行整理、求平均值与误差分析，并生成图表，把枯燥的数据变成直观的结论，提升实验报告质量。</p>
+          <ul class="proj-points">
+            <li>用 pandas 进行数据清洗与统计计算</li>
+            <li>用 matplotlib 绘制折线图与柱状图</li>
+            <li>自动生成实验数据汇总表格</li>
+          </ul>
+          <div class="tags">
+            <span class="tag accent">pandas</span><span class="tag">matplotlib</span><span class="tag">数据分析</span>
+          </div>
+        </div>
+
+        <!-- 项目5：LED按键控制电路实验 -->
+        <div class="proj-card reveal">
+          <div class="proj-icon">🔘</div>
+          <h3 class="proj-name">LED 按键控制电路实验（项目2）</h3>
+          <div class="proj-meta">🕒 2026.11　·　控制瑞萨板 LED 闪烁</div>
+          <p class="proj-desc">在瑞萨开发板基础上完成的按键控制 LED 实验，通过硬件电路实现人机交互。</p>
+          <ul class="proj-points">
+            <li><strong>目标</strong>：实现按键按下点亮 LED，松开熄灭</li>
+            <li><strong>我的工作</strong>：看懂原理图，独立完成接线、排查虚接等故障，验证电路逻辑</li>
+            <li><strong>收获</strong>：理解限流电阻作用，学会基础硬件调试</li>
+          </ul>
+          <div class="tags">
+            <span class="tag accent">面包板</span><span class="tag">LED灯</span><span class="tag">电阻</span><span class="tag">按键</span><span class="tag">杜邦线</span>
+          </div>
+          <div class="proj-video">
+            <video controls preload="metadata" playsinline poster="assets/led-blink-poster.jpg">
+              <source src="assets/led-blink.mp4" type="video/mp4">
+              您的浏览器不支持视频播放，请下载后查看。
+            </video>
+            <div class="video-cap"><span class="dot-rec"></span>实验实录 · 控制瑞萨板 LED 闪烁（约 1 分 33 秒）</div>
+          </div>
+        </div>
+
+        <!-- 项目6：个人简历静态网页 -->
+        <div class="proj-card featured reveal">
+          <div class="proj-icon">🌐</div>
+          <h3 class="proj-name">个人简历静态网页</h3>
+          <div class="proj-meta">🕒 2026.11　·　HTML + CSS、GitHub Pages</div>
+          <p class="proj-desc">搭建的线上个人简历站点，四个独立页面互相跳转，已通过 GitHub Pages 部署到公网，可直接访问。</p>
+          <ul class="proj-points">
+            <li><strong>目标</strong>：搭建线上个人简历站点，支持多页面跳转，可公网访问</li>
+            <li><strong>我的工作</strong>：编写页面结构、调整样式、处理图片路径，部署到 GitHub Pages 解决 404 问题</li>
+            <li><strong>收获</strong>：掌握静态网页基础、理解相对路径、学会 GitHub 仓库管理与 Pages 部署</li>
+          </ul>
+          <a class="proj-link" href="https://jiezouyubulushi.github.io/resume/" target="_blank" rel="noopener">
+            访问在线简历 ↗ https://jiezouyubulushi.github.io/resume/
+          </a>
+          <div class="tags" style="margin-top:16px">
+            <span class="tag accent">HTML</span><span class="tag">CSS</span><span class="tag">GitHub Pages</span><span class="tag">相对路径</span>
+          </div>
+        </div>
+
+        <!-- 项目7：网页文字游戏 -->
+        <div class="proj-card reveal">
+          <div class="proj-icon">🎮</div>
+          <h3 class="proj-name">网页文字游戏</h3>
+          <div class="proj-meta">🕒 2026.11　·　HTML + CSS + JavaScript</div>
+          <p class="proj-desc">一个在浏览器里运行的简单文字冒险小游戏，通过剧情分支与选择推动故事发展，同样部署在 GitHub Pages。</p>
+          <ul class="proj-points">
+            <li>用 HTML / CSS 搭建游戏界面与页面样式</li>
+            <li>用 JavaScript 实现剧情分支、选择交互与状态记录</li>
+            <li>部署到 GitHub Pages，可直接在线游玩</li>
+          </ul>
+          <a class="proj-link" href="https://jiezouyubulushi.github.io/resume-web/" target="_blank" rel="noopener">
+            在线试玩 ↗ https://jiezouyubulushi.github.io/resume-web/
+          </a>
+          <div class="tags" style="margin-top:16px">
+            <span class="tag accent">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">文字冒险</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 总结引导 ========== -->
+  <section class="section alt" style="padding:44px 0">
+    <div class="wrap" style="text-align:center">
+      <p class="lead reveal" style="margin:0 auto 20px">对项目或合作感兴趣？欢迎联系我。</p>
+      <a class="btn-primary" href="contact.html">查看联系方式 →</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 李雅婷 · 电子信息工程 · 电子261班</span>
+      <ul class="footer-nav">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html">关于</a></li>
+        <li><a href="projects.html">项目</a></li>
+        <li><a href="contact.html">联系</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

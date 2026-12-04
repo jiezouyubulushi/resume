@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于我 · 李雅婷 | 个人简历</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ========== 导航 ========== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <img class="avatar-mini" src="assets/photo.jpg" alt="李雅婷">
+      李雅婷<span class="dot">.</span>EE
+    </a>
+    <button class="nav-toggle" aria-label="展开导航" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">首页</a></li>
+      <li><a class="active" href="about.html">关于</a></li>
+      <li><a href="projects.html">项目</a></li>
+      <li><a href="contact.html">联系</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" style="padding:76px 0 40px">
+  <div class="grid-bg"></div>
+  <div class="wrap">
+    <span class="hero-tag">ABOUT ME</span>
+    <h1 class="hero-name" style="font-size:clamp(36px,5vw,54px)">关于我
+      <span class="en">Profile &amp; Learning Experience</span>
+    </h1>
+  </div>
+</header>
+
+<main>
+  <!-- ========== 个人介绍 ========== -->
+  <section class="section" style="padding-top:48px">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">01</span>
+        <h2 class="sec-title">自我介绍</h2>
+      </div>
+      <div class="skills">
+        <div>
+          <p class="lead reveal">
+            你好，我是<strong style="color:var(--text-primary);font-weight:500">李雅婷</strong>，来自电子261班，电子信息工程专业在读学生。
+            我对电子与信息技术有浓厚兴趣，专业课上认真对待每一次实验——无论是焊接电路、搭建单片机最小系统，
+            还是编写 Python 程序处理数据，我都习惯先把原理弄懂，再动手验证。
+          </p>
+          <p class="lead reveal" style="margin-top:16px">
+            我性格细致、有耐心，遇到 bug 愿意沉下来一点点排查。相信扎实的理论基础加上足够的动手实践，
+            才能把书本上的知识真正变成自己的能力。希望在未来继续深耕嵌入式与数据处理方向。
+          </p>
+        </div>
+        <div class="card reveal">
+          <img src="assets/photo.jpg" alt="李雅婷证件照" style="width:100%;border-radius:12px;display:block;background:#fff">
+          <p style="text-align:center;font-size:13px;color:var(--text-faint);margin-top:14px">李雅婷 · 电子261班</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 学习经历时间线 ========== -->
+  <section class="section alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">02</span>
+        <h2 class="sec-title">学习经历</h2>
+        <span class="sec-sub">EDUCATION</span>
+      </div>
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-head">
+            <span class="tl-role">电子信息工程专业 · 本科在读</span>
+            <span class="tl-place">电子261班</span>
+            <span class="tl-time">至今</span>
+          </div>
+          <p class="tl-desc">系统学习专业核心课程，并完成了单片机、传感器与 Python 相关的课程实验项目。</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-head">
+            <span class="tl-role">专业核心课程</span>
+            <span class="tl-place">夯实理论基础</span>
+          </div>
+          <p class="tl-desc">电路分析基础、模拟电子技术、数字电子技术、单片机原理及应用、信号与系统、Python 程序设计等。</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-head">
+            <span class="tl-role">课程实验与动手实践</span>
+            <span class="tl-place">软硬件结合</span>
+          </div>
+          <p class="tl-desc">完成四路流水灯、温度检测小程序等实验，熟悉从电路搭建、程序编写到调试验证的完整流程。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 技能 ========== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">03</span>
+        <h2 class="sec-title">技能清单</h2>
+        <span class="sec-sub">SKILLS</span>
+      </div>
+      <div class="skills">
+        <div class="card reveal">
+          <div class="skill-cat">
+            <div class="skill-cat-title"><span class="skill-cat-icon">🔧</span>硬件与仿真</div>
+            <ul class="tool-list">
+              <li>会用 <strong style="color:var(--text-primary);font-weight:600">Multisim</strong> 搭建模拟电路、数字电路仿真，看懂波形</li>
+              <li><strong style="color:var(--text-primary);font-weight:600">面包板实操</strong>：LED、电阻、按键基础电路接线、测试</li>
+              <li>看懂基础原理图，认识常用电子元器件（电阻、电容、二极管等）</li>
+            </ul>
+          </div>
+          <div class="skill-cat">
+            <div class="skill-cat-title"><span class="skill-cat-icon">🖥️</span>工具软件</div>
+            <ul class="tool-list">
+              <li><strong style="color:var(--text-primary);font-weight:600">Office</strong>：Word 报告排版、Excel 数据整理、PPT 汇报制作</li>
+              <li><strong style="color:var(--text-primary);font-weight:600">绘图</strong>：Visio 画电路框图、简单流程图</li>
+            </ul>
+          </div>
+          <div class="skill-cat">
+            <div class="skill-cat-title"><span class="skill-cat-icon">📖</span>其他能力</div>
+            <ul class="tool-list">
+              <li><strong style="color:var(--text-primary);font-weight:600">英语</strong>：四级备考，能看懂简单芯片、器件英文手册</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card reveal">
+          <h3 style="font-family:var(--font-display);font-size:16px;color:var(--text-primary);margin-bottom:22px">专业技能熟悉度</h3>
+          <div class="skill-row">
+            <div class="skill-row-head"><span class="skill-name">电路基础（模电 / 数电）</span><span class="skill-level">熟练</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="82%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-head"><span class="skill-name">单片机 / C 语言</span><span class="skill-level">熟练</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="78%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-head"><span class="skill-name">Python 程序设计</span><span class="skill-level">熟练</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-head"><span class="skill-name">Multisim / 电路仿真</span><span class="skill-level">掌握</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="72%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-row-head"><span class="skill-name">HTML + CSS 静态网页</span><span class="skill-level">掌握</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 下一页引导 ========== -->
+  <section class="section alt" style="padding:40px 0">
+    <div class="wrap" style="text-align:center">
+      <p class="lead reveal" style="margin:0 auto 20px">想看看我做过哪些实验项目？</p>
+      <a class="btn-primary" href="projects.html">查看项目作品 →</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 李雅婷 · 电子信息工程 · 电子261班</span>
+      <ul class="footer-nav">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html">关于</a></li>
+        <li><a href="projects.html">项目</a></li>
+        <li><a href="contact.html">联系</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

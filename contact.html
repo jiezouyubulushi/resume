@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系方式 · 李雅婷 | 个人简历</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ========== 导航 ========== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <img class="avatar-mini" src="assets/photo.jpg" alt="李雅婷">
+      李雅婷<span class="dot">.</span>EE
+    </a>
+    <button class="nav-toggle" aria-label="展开导航" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="about.html">关于</a></li>
+      <li><a href="projects.html">项目</a></li>
+      <li><a class="active" href="contact.html">联系</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <section class="section" style="padding-top:80px">
+    <div class="wrap">
+      <div class="contact-hero reveal">
+        <span class="hero-tag" style="margin-bottom:20px">CONTACT</span>
+        <h2 class="contact-title">欢迎联系我</h2>
+        <p class="lead" style="margin:0 auto">无论是关于项目、学习，还是简单的交流，都欢迎通过以下方式找到我。</p>
+      </div>
+
+      <div class="contact-grid reveal">
+        <!-- 邮箱 -->
+        <a class="contact-card" href="mailto:2435447215@qq.com">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div style="min-width:0">
+            <div class="contact-label">Email</div>
+            <div class="contact-value">2435447215@qq.com</div>
+          </div>
+          <button class="copy-btn" onclick="copyText(event,'2435447215@qq.com')">复制</button>
+        </a>
+
+        <!-- GitHub -->
+        <a class="contact-card" href="https://github.com/" target="_blank" rel="noopener">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </div>
+          <div style="min-width:0">
+            <div class="contact-label">GitHub</div>
+            <div class="contact-value">github.com/（ personal homepage）</div>
+          </div>
+          <span style="margin-left:auto;color:var(--accent)">↗</span>
+        </a>
+
+        <!-- 班级 -->
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Class / Major</div>
+            <div class="contact-value">电子261班 · 电子信息工程</div>
+          </div>
+        </div>
+
+        <!-- 位置 -->
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Location</div>
+            <div class="contact-value">校园 · 中国</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 留言引导 -->
+      <div class="card reveal" style="margin-top:30px;text-align:center;padding:40px 28px">
+        <div style="font-size:44px;margin-bottom:12px">💬</div>
+        <h3 style="font-family:var(--font-display);font-size:20px;color:var(--text-primary);margin-bottom:8px">期待与你交流</h3>
+        <p style="color:var(--text-secondary);font-size:14px;line-height:1.9;max-width:520px;margin:0 auto">
+          如果你也喜欢电子制作、单片机或 Python 编程，或者想交流学习心得，欢迎发邮件给我。我会尽快回复。
+        </p>
+        <a class="btn-primary" href="mailto:2435447215@qq.com" style="margin-top:22px">发送邮件 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 回到首页 -->
+  <section class="section alt" style="padding:40px 0">
+    <div class="wrap" style="text-align:center">
+      <a class="btn-ghost" href="index.html">← 返回首页</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 李雅婷 · 电子信息工程 · 电子261班</span>
+      <ul class="footer-nav">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html">关于</a></li>
+        <li><a href="projects.html">项目</a></li>
+        <li><a href="contact.html">联系</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+<script>
+function copyText(e, text) {
+  e.preventDefault();
+  e.stopPropagation();
+  if (navigator.clipboard) {
+    navigator.clipboard.writeText(text).then(function(){ e.target.textContent='已复制'; setTimeout(function(){e.target.textContent='复制';},2000); });
+  } else {
+    e.target.textContent='请手动复制';
+  }
+}
+</script>
+</body>
+</html>

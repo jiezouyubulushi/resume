@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>李雅婷 · 个人简历 | 电子信息工程</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ========== 导航：四页互通 ========== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <img class="avatar-mini" src="assets/photo.jpg" alt="李雅婷">
+      李雅婷<span class="dot">.</span>EE
+    </a>
+    <button class="nav-toggle" aria-label="展开导航" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+    <ul class="nav-links">
+      <li><a class="active" href="index.html">首页</a></li>
+      <li><a href="about.html">关于</a></li>
+      <li><a href="projects.html">项目</a></li>
+      <li><a href="contact.html">联系</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ========== Hero ========== -->
+<header class="hero">
+  <div class="grid-bg"></div>
+  <div class="wrap hero-flex">
+    <div class="hero-left">
+      <span class="hero-tag">电子信息工程专业 · 在读</span>
+      <h1 class="hero-name">李雅婷
+        <span class="en">Li Yating · Electronic &amp; Information Engineering</span>
+      </h1>
+      <p class="hero-role">电子信息工程 · 电子261班</p>
+      <p class="hero-desc">热爱硬件与编程的电子信息专业学生。从点亮第一颗 LED 到用 Python 处理传感器数据，享受把想法变成看得见、摸得着作品的过程。踏实、细致、乐于动手。</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="projects.html">查看项目作品
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a class="btn-ghost" href="contact.html">联系我</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="photo-frame">
+        <img src="assets/photo.jpg" alt="李雅婷证件照">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ========== 个人简介摘要 ========== -->
+  <section class="section alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">01</span>
+        <h2 class="sec-title">个人简介</h2>
+        <span class="sec-sub">ABOUT ME</span>
+      </div>
+      <p class="lead reveal">
+        我是电子261班的李雅婷，电子信息工程专业在读学生。专业学习涵盖电路分析、模拟/数字电子技术、单片机原理、信号与系统与 Python 程序设计。
+        我对接线与调试有耐心，喜欢从零搭建小型电子系统：从单片机控制流水灯，到用 Python 读取温度传感器并可视化数据，
+        每一次"跑通"都让我更相信"<strong style="color:var(--text-primary);font-weight:500">动手做</strong>"是最好的学习方式。
+      </p>
+      <div class="stats reveal" style="margin-top:36px">
+        <div class="card">
+          <div class="stat-num">电子<em>261</em></div>
+          <div class="stat-label">所在班级</div>
+          <div class="stat-note">电子信息工程专业</div>
+        </div>
+        <div class="card">
+          <div class="stat-num">4<em>门</em></div>
+          <div class="stat-label">核心硬件课程</div>
+          <div class="stat-note">电路 · 模电 · 数电 · 单片机</div>
+        </div>
+        <div class="card">
+          <div class="stat-num">3<em>个</em></div>
+          <div class="stat-label">课程实验项目</div>
+          <div class="stat-note">软硬件结合，均已跑通</div>
+        </div>
+        <div class="card">
+          <div class="stat-num">2<em>项</em></div>
+          <div class="stat-label">技能方向</div>
+          <div class="stat-note">硬件电路 + Python 编程</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 专业方向 ========== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">02</span>
+        <h2 class="sec-title">专业方向</h2>
+        <span class="sec-sub">FOCUS AREAS</span>
+      </div>
+      <div class="projects reveal">
+        <div class="card">
+          <div class="proj-icon">🔌</div>
+          <h3 class="proj-name">硬件电路</h3>
+          <p class="proj-desc">熟悉常用电子元件与电路基础，能看懂原理图、完成简单电路焊接与调试。</p>
+          <div class="tags"><span class="tag">电路分析</span><span class="tag">模拟电子</span><span class="tag">数字电子</span></div>
+        </div>
+        <div class="card">
+          <div class="proj-icon">⚙️</div>
+          <h3 class="proj-name">单片机开发</h3>
+          <p class="proj-desc">掌握 51 单片机基础与 C 语言编程，能做 GPIO 控制、定时中断等基础实验。</p>
+          <div class="tags"><span class="tag">51单片机</span><span class="tag">C语言</span><span class="tag">Proteus</span></div>
+        </div>
+        <div class="card">
+          <div class="proj-icon">🐍</div>
+          <h3 class="proj-name">Python 编程</h3>
+          <p class="proj-desc">能用 Python 处理数据、读取串口并将传感器数据绘制成直观的图表。</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">matplotlib</span><span class="tag">串口通信</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 快捷入口 ========== -->
+  <section class="section alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">03</span>
+        <h2 class="sec-title">继续了解</h2>
+        <span class="sec-sub">EXPLORE MORE</span>
+      </div>
+      <div class="link-grid reveal">
+        <a class="link-card" href="about.html">
+          <div class="link-icon">👩‍🎓</div>
+          <div><h3>关于我</h3><p>个人介绍与学习经历</p></div>
+          <span class="arrow">→</span>
+        </a>
+        <a class="link-card" href="projects.html">
+          <div class="link-icon">🛠️</div>
+          <div><h3>项目作品</h3><p>实验项目与实现说明</p></div>
+          <span class="arrow">→</span>
+        </a>
+        <a class="link-card" href="contact.html">
+          <div class="link-icon">✉️</div>
+          <div><h3>联系方式</h3><p>公开邮箱与 GitHub</p></div>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========== 页脚 ========== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 李雅婷 · 电子信息工程 · 电子261班</span>
+      <ul class="footer-nav">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html">关于</a></li>
+        <li><a href="projects.html">项目</a></li>
+        <li><a href="contact.html">联系</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
