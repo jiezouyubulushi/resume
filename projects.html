@@ -46,7 +46,37 @@
       </div>
 
       <div class="projects">
-        <!-- 项目1：四路流水灯 -->
+        <!-- ① Python 项目：温度检测 -->
+        <div class="proj-card reveal">
+          <div class="proj-icon">🌡️</div>
+          <h3 class="proj-name">温度检测 Python 小程序</h3>
+          <p class="proj-desc">用 Python 读取温度传感器（DS18B20）经串口上传的数据，实时显示温度并在超过阈值时发出提醒，同时用 matplotlib 绘制温度变化曲线。</p>
+          <ul class="proj-points">
+            <li>通过 pyserial 读取串口数据并解析温度值</li>
+            <li>设置温度阈值，超温时输出提示信息</li>
+            <li>用 matplotlib 实时绘制温度曲线，直观展示变化趋势</li>
+          </ul>
+          <div class="tags">
+            <span class="tag accent">Python</span><span class="tag">pyserial</span><span class="tag">DS18B20</span><span class="tag">matplotlib</span>
+          </div>
+        </div>
+
+        <!-- ① Python 项目：数据整理与可视化 -->
+        <div class="proj-card reveal">
+          <div class="proj-icon">📊</div>
+          <h3 class="proj-name">实验数据整理与可视化</h3>
+          <p class="proj-desc">用 Python 对多组实验测量数据进行整理、求平均值与误差分析，并生成图表，把枯燥的数据变成直观的结论，提升实验报告质量。</p>
+          <ul class="proj-points">
+            <li>用 pandas 进行数据清洗与统计计算</li>
+            <li>用 matplotlib 绘制折线图与柱状图</li>
+            <li>自动生成实验数据汇总表格</li>
+          </ul>
+          <div class="tags">
+            <span class="tag accent">pandas</span><span class="tag">matplotlib</span><span class="tag">数据分析</span>
+          </div>
+        </div>
+
+        <!-- ② 带视频实验：四路流水灯 -->
         <div class="proj-card featured reveal">
           <div class="proj-icon">💡</div>
           <h3 class="proj-name">四路流水灯</h3>
@@ -80,52 +110,7 @@
           </div>
         </div>
 
-        <!-- 项目2：温度检测 Python 小程序 -->
-        <div class="proj-card reveal">
-          <div class="proj-icon">🌡️</div>
-          <h3 class="proj-name">温度检测 Python 小程序</h3>
-          <p class="proj-desc">用 Python 读取温度传感器（DS18B20）经串口上传的数据，实时显示温度并在超过阈值时发出提醒，同时用 matplotlib 绘制温度变化曲线。</p>
-          <ul class="proj-points">
-            <li>通过 pyserial 读取串口数据并解析温度值</li>
-            <li>设置温度阈值，超温时输出提示信息</li>
-            <li>用 matplotlib 实时绘制温度曲线，直观展示变化趋势</li>
-          </ul>
-          <div class="tags">
-            <span class="tag accent">Python</span><span class="tag">pyserial</span><span class="tag">DS18B20</span><span class="tag">matplotlib</span>
-          </div>
-        </div>
-
-        <!-- 项目3：数字电压表 -->
-        <div class="proj-card reveal">
-          <div class="proj-icon">📟</div>
-          <h3 class="proj-name">简易数字电压表</h3>
-          <p class="proj-desc">基于单片机 ADC 模块的电压采集实验。将模拟电压转换为数字量，并在数码管上实时显示测量值，练习了 A/D 转换与显示驱动。</p>
-          <ul class="proj-points">
-            <li>理解 ADC 采样原理与参考电压设置</li>
-            <li>编写数码管动态扫描显示程序</li>
-            <li>对比万用表实测值，误差控制在合理范围</li>
-          </ul>
-          <div class="tags">
-            <span class="tag accent">ADC采样</span><span class="tag">数码管</span><span class="tag">单片机</span>
-          </div>
-        </div>
-
-        <!-- 项目4：Python 数据处理 -->
-        <div class="proj-card reveal">
-          <div class="proj-icon">📊</div>
-          <h3 class="proj-name">实验数据整理与可视化</h3>
-          <p class="proj-desc">用 Python 对多组实验测量数据进行整理、求平均值与误差分析，并生成图表，把枯燥的数据变成直观的结论，提升实验报告质量。</p>
-          <ul class="proj-points">
-            <li>用 pandas 进行数据清洗与统计计算</li>
-            <li>用 matplotlib 绘制折线图与柱状图</li>
-            <li>自动生成实验数据汇总表格</li>
-          </ul>
-          <div class="tags">
-            <span class="tag accent">pandas</span><span class="tag">matplotlib</span><span class="tag">数据分析</span>
-          </div>
-        </div>
-
-        <!-- 项目5：LED按键控制电路实验 -->
+        <!-- ② 带视频实验：LED 按键控制 -->
         <div class="proj-card reveal">
           <div class="proj-icon">🔘</div>
           <h3 class="proj-name">LED 按键控制电路实验（项目2）</h3>
@@ -148,7 +133,45 @@
           </div>
         </div>
 
-        <!-- 项目6：个人简历静态网页 -->
+        <!-- ③ 网页游戏 -->
+        <div class="proj-card featured reveal">
+          <a class="proj-cover-link" href="https://jiezouyubulushi.github.io/resume-web/" target="_blank" rel="noopener">
+            <img src="assets/game-cover.jpg" alt="《回声·2000》校园悬疑文字游戏封面">
+            <span class="cover-play">▶ 在线试玩</span>
+          </a>
+          <div class="proj-icon">🎮</div>
+          <h3 class="proj-name">《回声·2000》校园悬疑文字游戏</h3>
+          <div class="proj-meta">🕒 2026.11　·　HTML + CSS + JavaScript</div>
+          <p class="proj-desc">一个在浏览器里运行的校园悬疑文字冒险小游戏，通过剧情分支与选择推动故事发展，同样部署在 GitHub Pages。</p>
+          <ul class="proj-points">
+            <li>用 HTML / CSS 搭建游戏界面与页面样式</li>
+            <li>用 JavaScript 实现剧情分支、选择交互与状态记录</li>
+            <li>部署到 GitHub Pages，可直接在线游玩</li>
+          </ul>
+          <a class="proj-link" href="https://jiezouyubulushi.github.io/resume-web/" target="_blank" rel="noopener">
+            在线试玩 ↗ https://jiezouyubulushi.github.io/resume-web/
+          </a>
+          <div class="tags" style="margin-top:16px">
+            <span class="tag accent">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">文字冒险</span>
+          </div>
+        </div>
+
+        <!-- ④ 其他项目：数字电压表 -->
+        <div class="proj-card reveal">
+          <div class="proj-icon">📟</div>
+          <h3 class="proj-name">简易数字电压表</h3>
+          <p class="proj-desc">基于单片机 ADC 模块的电压采集实验。将模拟电压转换为数字量，并在数码管上实时显示测量值，练习了 A/D 转换与显示驱动。</p>
+          <ul class="proj-points">
+            <li>理解 ADC 采样原理与参考电压设置</li>
+            <li>编写数码管动态扫描显示程序</li>
+            <li>对比万用表实测值，误差控制在合理范围</li>
+          </ul>
+          <div class="tags">
+            <span class="tag accent">ADC采样</span><span class="tag">数码管</span><span class="tag">单片机</span>
+          </div>
+        </div>
+
+        <!-- ④ 其他项目：个人简历网页 -->
         <div class="proj-card featured reveal">
           <div class="proj-icon">🌐</div>
           <h3 class="proj-name">个人简历静态网页</h3>
@@ -164,25 +187,6 @@
           </a>
           <div class="tags" style="margin-top:16px">
             <span class="tag accent">HTML</span><span class="tag">CSS</span><span class="tag">GitHub Pages</span><span class="tag">相对路径</span>
-          </div>
-        </div>
-
-        <!-- 项目7：网页文字游戏 -->
-        <div class="proj-card reveal">
-          <div class="proj-icon">🎮</div>
-          <h3 class="proj-name">网页文字游戏</h3>
-          <div class="proj-meta">🕒 2026.11　·　HTML + CSS + JavaScript</div>
-          <p class="proj-desc">一个在浏览器里运行的简单文字冒险小游戏，通过剧情分支与选择推动故事发展，同样部署在 GitHub Pages。</p>
-          <ul class="proj-points">
-            <li>用 HTML / CSS 搭建游戏界面与页面样式</li>
-            <li>用 JavaScript 实现剧情分支、选择交互与状态记录</li>
-            <li>部署到 GitHub Pages，可直接在线游玩</li>
-          </ul>
-          <a class="proj-link" href="https://jiezouyubulushi.github.io/resume-web/" target="_blank" rel="noopener">
-            在线试玩 ↗ https://jiezouyubulushi.github.io/resume-web/
-          </a>
-          <div class="tags" style="margin-top:16px">
-            <span class="tag accent">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">文字冒险</span>
           </div>
         </div>
       </div>
