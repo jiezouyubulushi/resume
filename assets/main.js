@@ -126,12 +126,12 @@
     "实验实录 · 控制瑞萨板 LED 闪烁（约 1 分 33 秒）": "Demo video · Renesas board LED blinking (~1 min 33 s)",
 
     "▶ 在线试玩": "▶ Play Online",
-    "《回声·2000》校园悬疑文字游戏": "\"Echo 2000\" Campus Mystery Text Game",
-    "一个在浏览器里运行的校园悬疑文字冒险小游戏，通过剧情分支与选择推动故事发展，同样部署在 GitHub Pages。": "A browser-based campus mystery text adventure driven by branching choices, also deployed on GitHub Pages.",
-    "用 HTML / CSS 搭建游戏界面与页面样式": "Build game UI and styles with HTML / CSS",
-    "用 JavaScript 实现剧情分支、选择交互与状态记录": "Implement story branches, choices and state tracking with JavaScript",
-    "部署到 GitHub Pages，可直接在线游玩": "Deployed on GitHub Pages, playable online",
-    "在线试玩 ↗ https://jiezouyubulushi.github.io/resume-web/": "Play online ↗ https://jiezouyubulushi.github.io/resume-web/",
+    "《深夜实验：串口异闻录》恐怖解谜互动游戏": "\"Midnight Lab: Serial Port Anomaly\" Horror Puzzle Game",
+    "23:47，薛导发来排错任务。屏幕随即乱码，错误弹窗层层叠起，右上角的眼球一眨不眨。答对三题才能逃离，答错，整页文字将彻底崩坏。": "At 23:47, the advisor sends an urgent debugging task. The screen glitches, error pop-ups stack up, and an eye in the corner never blinks. Answer three questions correctly to escape—get one wrong and the whole page collapses into chaos.",
+    "用 HTML / CSS 搭建故障风界面、层叠报错弹窗与动态眼球元素": "Build a glitch-style UI, stacked error pop-ups and animated eye elements with HTML / CSS",
+    "用 JavaScript 实现三题排错解谜、乱码文字崩坏与多结局分支": "Implement three-question debugging puzzles, text corruption and multiple endings with JavaScript",
+    "用 Web Audio 合成氛围音效，部署到 GitHub Pages 可直接在线游玩": "Synthesize atmospheric audio with Web Audio and deploy on GitHub Pages for instant play",
+    "在线试玩 ↗ https://jiezouyubulushi.github.io/scarygame/": "Play online ↗ https://jiezouyubulushi.github.io/scarygame/",
 
     "简易数字电压表": "Simple Digital Voltmeter",
     "基于单片机 ADC 模块的电压采集实验。将模拟电压转换为数字量，并在数码管上实时显示测量值，练习了 A/D 转换与显示驱动。": "Voltage acquisition using the MCU ADC module. Convert analog voltage to digital and display on a 7-segment display, practicing A/D conversion and display driving.",
@@ -168,7 +168,8 @@
     "// 依次点亮第 i 个 LED": "// light up the i-th LED in turn",
     "🕒 2026.11 · 控制瑞萨板 LED 闪烁": "🕒 2026.11 · Renesas board LED blinking",
     "🕒 2026.11 · 瑞萨 RA4M2mini 开发板": "🕒 2026.11 · Renesas RA4M2mini Board",
-    "联系方式": "Contact", "文字冒险": "Text Adventure", "相对路径": "Relative Paths",
+    "联系方式": "Contact", "恐怖解谜": "Horror Puzzle", "相对路径": "Relative Paths",
+    "《深夜实验：串口异闻录》恐怖解谜互动游戏封面": "\"Midnight Lab: Serial Port Anomaly\" Horror Puzzle Game cover",
     "ADC采样": "ADC Sampling", "GPIO控制": "GPIO Control", "数据分析": "Data Analysis",
     "数码管": "7-Segment", "单片机": "MCU", "瑞萨RA4M2mini": "Renesas RA4M2mini",
     "面包板": "Breadboard", "LED灯": "LED", "电阻": "Resistor", "按键": "Button", "杜邦线": "Jumper Wires"
